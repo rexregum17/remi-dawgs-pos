@@ -1,0 +1,13 @@
+# Remi Dawgs play register. Static files at the repo root. No build.
+services:
+  - type: web
+    name: remi-dawgs
+    runtime: static
+    staticPublishPath: .
+    headers:
+      - path: /sw.js
+        name: Cache-Control
+        value: no-cache
+      - path: /manifest.webmanifest
+        name: Content-Type
+        value: application/manifest+json
